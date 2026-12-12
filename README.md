@@ -32,8 +32,7 @@ Developed a sales analytics dashboard with KPIs, revenue trends, regional perfor
 - Data Engineering Fundamentals
 
 ## 🌐 Connect With Me
-- LinkedIn: 
-www.linkedin.com/in/1am1n
+- LinkedIn: [linkedin.com/in/dataamin](https://www.linkedin.com/in/dataamin)
 - Email: 1.am1n.connects@gmail.com
 
 ⭐ Open to internships and entry-level Data Analyst opportunities.
